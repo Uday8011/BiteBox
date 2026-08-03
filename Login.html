@@ -1,68 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BiteBox</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
     <link rel="stylesheet" href="css/index.css">
     <script src="https://kit.fontawesome.com/27cfa59273.js" crossorigin="anonymous"></script>
     <link rel="icon" type="image/x-icon" href="images/favicon/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-    <header>
-        <nav>
 
-            <img src="images/logo.png" alt="BiteBox Logo" width="180">
+    <section class="auth-container">
+        <div class="auth-box">
+            <div class="icon-circle">
+                <span class="material-symbols-outlined">person</span>
+            </div>
+            <!-- <img src="images/logo.png" alt="BiteBox Logo" width="180"> -->
+            <h2>Welcome Back!</h2>
 
-            
-                <ul>
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="Menu.html">Menu</a></li>
-                    <li><a href="BiteDeals.html">BiteDeals</a></li>
-                    <li><a href="Cart.html"><i class="fa-solid fa-cart-arrow-down"></i></a></li>
-                    <li><a href="Login.html"><i class="fa-solid fa-right-to-bracket"></i>Login</a></li>
-                </ul>
-            
+            <form>
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter Email" required>
 
-        </nav>
-    </header>
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter Password" required>
 
-<section class="auth-container">
-<div class="auth-box">
-    <div class="icon-circle">
-    <span class="material-symbols-outlined">person</span>
-    </div>
-    <!-- <img src="images/logo.png" alt="BiteBox Logo" width="180"> -->
-    <h2>Welcome Back!</h2>
+                <div class="options">
 
-    <form>
-        <label for="email">Email</label>
-        <input type="email" id="email" placeholder="Enter Email" required>
-        
-        <label for="password">Password</label>
-        <input type="password" id="password" placeholder="Enter Password" required>
+                    <label class="remember">
+                        <input type="checkbox">
+                        Remember Me
+                    </label>
 
-        <div class="options">
+                    <a href="#">Forgot Password?</a>
 
-            <label class="remember">
-                <input type="checkbox">
-                Remember Me
-            </label>
+                </div>
 
-            <a href="#">Forgot Password?</a>
+                <button type="button" onclick="login()">Login</button>
 
+                <a href="index.html" class="back-home">
+                    <i class="fa-solid fa-arrow-left"></i> Back to Home
+                </a>
+
+            </form>
+
+            <p id="error" style="color: red;"></p>
+            <br>
+            <hr>
+            <p>Don't have an account?&nbsp;<a href="signup.html">SignUp</a></p>
         </div>
+    </section>
 
-        <button type="submit">Login</button>
-    </form>
-    <br>
-    <hr>
-    <p>Don't have an account?&nbsp;<a href="signup.html">SignUp</a></p>
-</div>
-</section>
+    <script src="js/script.js"></script>
 </body>
+
 </html>
