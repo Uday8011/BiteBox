@@ -29,8 +29,15 @@
                 <label for="email">Email</label>
                 <input type="email" id="email" placeholder="Enter Email" required>
 
-                <label for="password">Password</label>
-                <input type="password" id="password" placeholder="Enter Password" required>
+                <div style="position: relative;">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter Password" required>
+
+                    <span onclick="showPassword()"
+                        style="cursor: pointer; position: absolute; right: 10px; top: 65%; transform: translateY(-50%);">
+                        <i class="fa-solid fa-eye" id="eye-icon" style="color: black;"></i>
+                    </span>
+                </div>
 
                 <div class="options">
 

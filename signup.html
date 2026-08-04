@@ -32,18 +32,30 @@
                 <Label for="email">Email Address</Label>
                 <input type="email" id="email" placeholder="Email" required>
 
-                <label for="password">Password</label>
-                <input type="password" id="password" placeholder="Password" required>
+                <div style="position: relative;">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Password" required>
 
-                <label for="password1">Confirm Password</label>
-                <input type="password" id="password1" placeholder="Confirm Password" required>
+                    <span onclick="togglePassword('password','eye1')"
+                        style="cursor:pointer; position:absolute; right:10px; top:25%;">
+                        <i class="fa-solid fa-eye" id="eye1" style="color: black;"></i>
+                    </span>
+
+                    <label for="password1">Confirm Password</label>
+                    <input type="password" id="password1" placeholder="Confirm Password" required>
+
+                    <span onclick="togglePassword('password1','eye2')"
+                        style="cursor:pointer; position:absolute; right:10px; top:75%;">
+                        <i class="fa-solid fa-eye" id="eye2" style="color: black;"></i>
+                    </span>
+                </div>
 
                 <div class="options">
                     <label class="remember">
                         <input type="checkbox">I agree to the Terms of Services and Privacy Policy
                     </label>
                 </div>
-                <button type="submit">Sign Up</button>
+                <button type="button">Sign Up</button>
             </form>
             <br>
             <hr>

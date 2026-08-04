@@ -17,3 +17,34 @@ function login() {
         // password.style.color = "red";
     }
 }
+
+function showPassword() {
+    const password = document.getElementById("password");
+
+    const icon = document.getElementById("eye-icon");
+    if(password.type === "password"){
+        password.type="text";
+        icon.classList.remove("fa-eye");
+        icon.classList.add("fa-eye-slash");
+    }
+    else{
+        password.type="password";
+        icon.classList.remove("fa-eye-slash");
+        icon.classList.add("fa-eye");
+    }
+}
+
+function togglePassword(inputId, eyeId) {
+    const password = document.getElementById(inputId);
+    const eye = document.getElementById(eyeId);
+
+    if (password.type === "password") {
+        password.type = "text";
+        eye.classList.remove("fa-eye");
+        eye.classList.add("fa-eye-slash");
+    } else {
+        password.type = "password";
+        eye.classList.remove("fa-eye-slash");
+        eye.classList.add("fa-eye");
+    }
+}
